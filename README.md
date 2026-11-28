@@ -21,4 +21,5 @@ Make sure you have **Python 3.x** installed, then install the required libraries
 
 To run the code, you can use Spyder IDE, PyCharm, JupyterLab, or Google Colab.
 
-[!WARNING] All algorithm scripts and the .csv dataset file must be located in the same folder; otherwise, the code will raise an error.
+> [!WARNING]
+> All algorithm scripts and the `.csv` dataset file must be located in the **same folder**; otherwise, the code will raise an error.
