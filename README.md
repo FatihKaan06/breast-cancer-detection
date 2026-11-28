@@ -20,4 +20,5 @@ The `Comparison_of_algorithms` file visualizes the ROC-AUC curves and confusion 
 Make sure you have **Python 3.x** installed, then install the required libraries using `pip`:
 
 To run the code, you can use Spyder IDE, PyCharm, JupyterLab, or Google Colab.
-Attention: All algorithm scripts and the .csv dataset file must be located in the same folder; otherwise, the code will raise an error.
+
+[!WARNING] All algorithm scripts and the .csv dataset file must be located in the same folder; otherwise, the code will raise an error.
