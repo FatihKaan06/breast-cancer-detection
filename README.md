@@ -1,11 +1,16 @@
-This project predicts breast cancer using structural features and shape data.
+Polished Project Description (README Draft)
 
-Project Workflow:
+Breast Cancer Prediction Using Structural & Shape FeaturesThis project predicts whether breast tumors are benign or malignant using structural and morphological cell nuclei data.
 
-Data Preprocessing: Cleaned and prepared the raw data for modeling.
+Project WorkflowData Preprocessing: Cleaned, formatted, and prepared the raw dataset for modeling.
 
-Train-Test Split: Separated the dataset into training and testing sets.
+Train-Test Split: Partitioned the dataset into dedicated training and testing sets to evaluate generalization on unseen data.Model 
 
-Model Implementation: Built an Artificial Neural Network (ANN) from scratch using a class structure. Additionally, implemented ensemble learning algorithms—including XGBoost, AdaBoost, and a Majority Voting classifier—to enhance predictive performance.
+Implementation:Custom ANN: Built an Artificial Neural Network from scratch using an object-oriented class structure.
 
-Evaluation: Assessed and compared the models' performance on test data using a confusion matrix, accuracy, and the F1 Score (the harmonic mean of precision and recall).
+Ensemble Learning: Implemented XGBoost, AdaBoost, and a Majority Voting classifier to boost predictive stability and accuracy.   
+
+Evaluation: Benchmarked all models on the test set using a Confusion Matrix, Accuracy, F1 Score (the harmonic mean of precision and recall), and ROC-AUC curves.   
+
+Model Comparison:
+The Comparison_of_algorithms file visualizes the ROC-AUC curves and confusion matrices across all classifiers, highlighting which algorithm is best suited for the breast cancer dataset.
