@@ -1,4 +1,4 @@
-Polished Project Description (README Draft)
+Polished Project Description (README Draft):
 
 Breast Cancer Prediction Using Structural & Shape FeaturesThis project predicts whether breast tumors are benign or malignant using structural and morphological cell nuclei data.
 
